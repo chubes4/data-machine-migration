@@ -1,0 +1,26 @@
+# Development files
+.git/
+.gitignore
+.DS_Store
+*.log
+
+# Build system
+build.sh
+.buildignore
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation that should be excluded from distribution
+CLAUDE.md
+README.MD
+
+# OS files
+Thumbs.db
+
+# Temporary and cache files
+*.tmp
+*.cache
